@@ -1,0 +1,78 @@
+.similerJobsContainerList {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr); /* ✅ 3 cards */
+  gap: 20px;
+  padding: 0;
+  list-style-type: none;
+  width: 90%;
+}
+
+/* Card */
+.jobsList {
+  background-color: #272727;
+  padding: 20px;
+  border-radius: 12px;
+  color: white;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+/* Top section */
+.top-section {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  margin-bottom: 15px;
+}
+
+.companyLogoUrl {
+  width: 50px;
+  height: 50px;
+}
+
+/* Title */
+.title {
+  font-size: 16px;
+}
+
+/* Rating */
+.ratingIconss {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.similerJobstitleIcon {
+  margin-top: 15px;
+}
+
+.starIcon {
+  color: #fbbf24;
+}
+
+/* Description heading */
+.desc-heading {
+  font-size: 16px;
+  margin: 10px 0 15px;
+}
+
+/* Description text */
+.jobDescription {
+  font-size: 14px;
+  line-height: 1.6;
+  color: #d1d5db;
+}
+
+/* Responsive */
+@media screen and (max-width: 768px) {
+  .similerJobsContainerList {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media screen and (max-width: 480px) {
+  .similerJobsContainerList {
+    grid-template-columns: 1fr;
+    width: 100%;
+  }
+}

@@ -1,0 +1,73 @@
+.ProfileBg {
+  background-image: url('https://assets.ccbp.in/frontend/react-js/profile-bg.png');
+  background-repeat: no-repeat;
+  background-size: cover;
+  border-radius: 20px;
+  padding: 15px;
+  width: 100%; /* ✅ full width */
+  max-width: 350px; /* optional for desktop */
+}
+
+/* wrapper to control width properly */
+.profile-wrapper {
+  width: 100%;
+}
+
+.profile_details {
+  padding: 10px;
+  font-family: 'Roboto';
+}
+
+.profileImageUrl {
+  width: 60px;
+  height: 60px;
+  border-radius: 50%; /* ✅ circle like UI */
+}
+
+.Profilename {
+  color: #6366f1;
+  font-size: 18px;
+  margin: 10px 0 5px 0;
+}
+
+.shortBio {
+  color: #2c364c;
+  font-size: 14px;
+}
+
+/* Loader */
+.loader-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 200px;
+}
+
+/* Failure */
+.profile-failure {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 200px;
+}
+
+/* HR line */
+.hr-line {
+  border: 1px solid #64748b;
+  width: 100%; /* ✅ full width */
+  margin: 15px 0;
+}
+
+/* 📱 MOBILE FIX */
+@media screen and (max-width: 768px) {
+  .ProfileBg {
+    width: 100%;
+    max-width: 100%;
+    border-radius: 15px;
+  }
+
+  .profile_details {
+    width: 100%;
+    padding: 15px;
+  }
+}

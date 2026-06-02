@@ -1,0 +1,266 @@
+.jobs-container {
+  display: flex;
+  background-color: black;
+  align-items: flex-start;
+}
+
+/* FIXED ALIGNMENT */
+.jobs-content {
+  flex: 1;
+  max-width: 75%;
+  margin-left: 20px;
+  display: flex;
+  flex-direction: column;
+}
+
+/* SEARCH BAR FIX */
+.search-container {
+  display: flex;
+  align-items: center;
+  width: 100%;
+  max-width: 600px;
+  margin-bottom: 20px;
+}
+
+.input {
+  width: 100%;
+  height: 34px;
+  background: transparent;
+  border: 1px solid #f8fafc;
+  border-right: none;
+  outline: none;
+  color: white;
+  padding-left: 10px;
+  font-family: 'Roboto';
+}
+
+.search-btn {
+  height: 34px;
+  width: 45px;
+  background-color: #272727;
+  border: 1px solid #f8fafc;
+  border-left: none;
+  color: white;
+  cursor: pointer;
+}
+
+.title {
+  color: white;
+  font-size: 18px;
+  padding: 0;
+  margin: 0;
+}
+
+.listJobDetails {
+  background-color: #272727;
+  margin-bottom: 20px;
+  border-radius: 10px;
+  padding: 20px;
+  list-style-type: none;
+}
+
+.companyLogoUrl {
+  width: 60px;
+  height: 60px;
+}
+
+.detailsOfJobs {
+  display: flex;
+  gap: 20px;
+  align-items: center;
+  padding: 0;
+}
+
+.loading {
+  color: white;
+}
+
+.loader-containers {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 50vh;
+}
+
+/* JOB LIST FIX */
+.jobs-content ul {
+  padding: 0;
+  margin: 0;
+  width: 100%;
+}
+
+/* TEXT STYLES */
+.rating {
+  color: white;
+}
+
+.jobDetailsList {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.joblocations {
+  display: flex;
+  gap: 20px;
+}
+
+.location {
+  color: white;
+  font-family: Roboto;
+}
+
+.employmentType {
+  color: white;
+  font-family: Roboto;
+}
+
+.packagePerAnnum {
+  color: white;
+  font-family: Roboto;
+}
+
+.jobDescription {
+  line-height: 1.5;
+  color: white;
+  margin-top: 0;
+}
+
+.divider {
+  border: 1px solid #475569;
+  margin: 15px 0;
+}
+
+.ratingIcons {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.starIcon {
+  color: #fbbf24;
+}
+
+.titleDescrption {
+  margin-top: 20px;
+}
+
+.locationDetails {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+
+.locationIcons {
+  color: white;
+  font-size: 20px;
+}
+
+.Description {
+  color: white;
+  font-size: 18px;
+}
+
+a {
+  text-decoration: none;
+}
+
+/* EMPTY + FAILURE */
+.no-jobs-container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  height: 100vh;
+  color: white;
+}
+
+.failure-container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  height: 100vh;
+  color: white;
+}
+
+.RetryButton {
+  background-color: #4f46e5;
+  color: white;
+  border: none;
+  outline: none;
+  padding: 8px 18px;
+  font-family: Roboto;
+  border-radius: 5px;
+  font-weight: 500;
+  cursor: pointer;
+}
+
+/* ✅ TABLET */
+@media screen and (max-width: 768px) {
+  .jobs-container {
+    flex-direction: column;
+    padding: 5px;
+  }
+
+  .jobs-content {
+    width: 100%;
+    max-width: 100%;
+    margin-left: 0;
+    padding: 5px;
+  }
+
+  .detailsOfJobs {
+    width: 100%;
+    padding: 15px;
+  }
+
+  .search-container {
+    width: 100%;
+    max-width: 100%;
+  }
+
+  .listJobDetails {
+    margin-bottom: 15px;
+    width: 100%;
+  }
+
+  .jobDetailsList {
+    align-items: flex-start;
+    gap: 10px;
+  }
+
+  .joblocations {
+    gap: 5px;
+  }
+
+  .no-jobs-img,
+  .failure-img {
+    width: 100%;
+  }
+
+  .failure-heading,
+  .failure-description {
+    text-align: center;
+  }
+}
+
+/* ✅ MOBILE */
+@media screen and (max-width: 480px) {
+  .companyLogoUrl {
+    width: 50px;
+    height: 50px;
+  }
+
+  .title {
+    font-size: 16px;
+  }
+
+  .Description {
+    font-size: 16px;
+  }
+
+  .search-btn {
+    width: 40px;
+  }
+}
